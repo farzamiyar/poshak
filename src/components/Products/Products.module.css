@@ -1,0 +1,4 @@
+.products { padding-top: 28px; padding-bottom: 36px; }
+.card { border: 0; box-shadow: 0 3px 15px rgb(0 0 0 / 9%); transition: transform .2s ease; }
+.card:hover { transform: translateY(-4px); }
+.productImage { height: 240px; object-fit: cover; }

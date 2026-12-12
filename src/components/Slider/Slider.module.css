@@ -1,0 +1,6 @@
+.slider { width: min(100% - 32px, 1200px); margin: 24px auto; }
+.slide { position: relative; overflow: hidden; border-radius: 12px; }
+.slide img { display: block; width: 100%; height: 390px; object-fit: cover; }
+.slide h2 { position: absolute; right: 7%; bottom: 9%; margin: 0; padding: 12px 20px; color: white; background: rgb(0 0 0 / 48%); border-radius: 8px; font-size: clamp(1rem, 3vw, 2rem); }
+@media (max-width: 768px) { .slide img { height: 260px; } }
+@media (max-width: 576px) { .slide img { height: 190px; } .slide h2 { right: 5%; bottom: 8%; padding: 8px 12px; } }
